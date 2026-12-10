@@ -4,7 +4,7 @@ A high-fashion editorial website with layered mountain parallax, a WebGL portrai
 
 **Live demo:** https://uruv-website-zyberlane.vercel.app
 
-![Hero](hero.png)
+![Hero](1-hero.png)
 
 ## About
 
