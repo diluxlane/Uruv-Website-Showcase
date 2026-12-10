@@ -1,6 +1,6 @@
 # URUV — Beyond the still
 
-A high-fashion editorial website with layered mountain parallax, a WebGL portrait archive and scroll-driven runway sequences, adapted by Zyberlane. Inspired by Jishnu Mondal.
+A high-fashion editorial concept project with layered mountain parallax, a WebGL portrait archive and scroll-driven runway sequences, adapted by Zyberlane. Inspired by Jishnu Mondal.
 
 **Live demo:** https://uruv-website-zyberlane.vercel.app
 
